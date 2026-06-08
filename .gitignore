@@ -1,0 +1,22 @@
+# Folder data/dataset (biasanya berukuran besar)
+data/
+Download/
+
+# Folder output/model hasil training
+models/
+output/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Environment virtual
+venv/
+env/
+.env
+
+# MacOS files
+.DS_Store
+
+# Mobile App
+Mobapp/
